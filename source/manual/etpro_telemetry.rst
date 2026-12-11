@@ -56,7 +56,7 @@ We will register your sensor(s) anonymized at Proofpoint.
     only know how many sensors an account owns. Your network statistics received by Proofpoint won’t be shared with us.
 
 
-Sign up for ET Pro Telemetry edition `here <https://shop.opnsense.com/>`__
+Sign up for ET Pro Telemetry edition `OPNsense shop <https://shop.opnsense.com/product/etpro-telemetry/>`__.
 
 
 --------------------------------------
